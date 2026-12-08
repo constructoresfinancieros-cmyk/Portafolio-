@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T02:42:04.414910+00:00",
-  "bcv_rate": 936.35,
+  "updated_at": "2026-12-08T23:51:39.719146+00:00",
+  "bcv_rate": 936.96,
   "stocks": [
     {
       "ticker": "MVZ.A",
@@ -13,24 +13,24 @@
     {
       "ticker": "MVZ.B",
       "name": "Mercantil Servicios Financieros, C.A. (Clase B)",
-      "price": 9775.0,
-      "change_pct": 5.33,
+      "price": 9765.0,
+      "change_pct": 5.23,
       "precio_cierre_anterior": 9280.0,
       "live": true
     },
     {
       "ticker": "BVL",
       "name": "Banco de Venezuela, S.A. Banco Universal",
-      "price": 2060.0,
-      "change_pct": -1.39,
+      "price": 2046.99,
+      "change_pct": -2.01,
       "precio_cierre_anterior": 2089.0,
       "live": true
     },
     {
       "ticker": "BPV",
       "name": "Banco Provincial, S.A. Banco Universal",
-      "price": 3069.0,
-      "change_pct": 2.3,
+      "price": 1520.0,
+      "change_pct": -49.33,
       "precio_cierre_anterior": 3000.0,
       "live": true
     },
@@ -45,16 +45,16 @@
     {
       "ticker": "RST",
       "name": "C.A. Ron Santa Teresa",
-      "price": 760.0,
-      "change_pct": -3.06,
+      "price": 765.0,
+      "change_pct": -2.42,
       "precio_cierre_anterior": 784.0,
       "live": true
     },
     {
       "ticker": "RST.B",
       "name": "C.A. Ron Santa Teresa (Clase B)",
-      "price": 555.0,
-      "change_pct": -4.3,
+      "price": 550.0,
+      "change_pct": -5.16,
       "precio_cierre_anterior": 579.93,
       "live": true
     },
@@ -101,8 +101,8 @@
     {
       "ticker": "EFE",
       "name": "Productos EFE, S.A.",
-      "price": 230.0,
-      "change_pct": 0.0,
+      "price": 235.0,
+      "change_pct": 2.17,
       "precio_cierre_anterior": 230.0,
       "live": true
     },
@@ -117,8 +117,8 @@
     {
       "ticker": "TDV.D",
       "name": "C.A. Nacional Teléfonos de Venezuela (CANTV, Clase D)",
-      "price": 1349.0,
-      "change_pct": -1.53,
+      "price": 1330.0,
+      "change_pct": -2.92,
       "precio_cierre_anterior": 1370.0,
       "live": true
     },
@@ -141,8 +141,8 @@
     {
       "ticker": "MPA",
       "name": "Manufacturas de Papel, C.A.",
-      "price": 207.0,
-      "change_pct": -8.0,
+      "price": 227.68,
+      "change_pct": 1.19,
       "precio_cierre_anterior": 225.0,
       "live": true
     },
@@ -157,24 +157,24 @@
     {
       "ticker": "PTN",
       "name": "Protinal, C.A.",
-      "price": 1450.0,
-      "change_pct": 0.0,
+      "price": 1400.0,
+      "change_pct": -3.45,
       "precio_cierre_anterior": 1450.0,
       "live": true
     },
     {
       "ticker": "PCP.B",
       "name": "Fondo Petrolia, C.A. (Clase B)",
-      "price": 193.0,
-      "change_pct": -3.48,
+      "price": 186.0,
+      "change_pct": -6.98,
       "precio_cierre_anterior": 199.95,
       "live": true
     },
     {
       "ticker": "SVS",
       "name": "Siderúrgica Venezolana \"Sivensa\", S.A.",
-      "price": 1599.95,
-      "change_pct": 0.0,
+      "price": 1500.0,
+      "change_pct": -6.25,
       "precio_cierre_anterior": 1599.95,
       "live": true
     },
@@ -189,8 +189,8 @@
     {
       "ticker": "BVCC",
       "name": "Bolsa de Valores de Caracas, C.A.",
-      "price": 928.0,
-      "change_pct": 0.0,
+      "price": 920.0,
+      "change_pct": -0.86,
       "precio_cierre_anterior": 928.0,
       "live": true
     },
@@ -205,8 +205,8 @@
     {
       "ticker": "CRM.A",
       "name": "Corimon, C.A.",
-      "price": 770.0,
-      "change_pct": 0.0,
+      "price": 705.0,
+      "change_pct": -8.44,
       "precio_cierre_anterior": 770.0,
       "live": true
     },

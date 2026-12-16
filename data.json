@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:12:20.004357+00:00",
+  "updated_at": "2026-12-16T21:28:20.404451+00:00",
   "bcv_rate": 939.76,
   "stocks": [
     {
@@ -8,7 +8,7 @@
       "price": 13000.0,
       "change_pct": 5.26,
       "precio_cierre_anterior": 12350.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "MVZ.B",
@@ -16,7 +16,7 @@
       "price": 9500.0,
       "change_pct": -5.0,
       "precio_cierre_anterior": 10000.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "BVL",
@@ -24,7 +24,7 @@
       "price": 2095.0,
       "change_pct": 2.4,
       "precio_cierre_anterior": 2045.99,
-      "live": true
+      "live": false
     },
     {
       "ticker": "BPV",
@@ -32,7 +32,7 @@
       "price": 1773.0,
       "change_pct": -0.33,
       "precio_cierre_anterior": 1778.9,
-      "live": true
+      "live": false
     },
     {
       "ticker": "BNC",
@@ -40,7 +40,7 @@
       "price": 252.0,
       "change_pct": -0.4,
       "precio_cierre_anterior": 253.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "RST",
@@ -48,7 +48,7 @@
       "price": 840.0,
       "change_pct": 5.0,
       "precio_cierre_anterior": 800.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "RST.B",
@@ -56,7 +56,7 @@
       "price": 599.9,
       "change_pct": 4.33,
       "precio_cierre_anterior": 575.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "FNV",
@@ -64,7 +64,7 @@
       "price": 84.0,
       "change_pct": 0.0,
       "precio_cierre_anterior": 84.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "CGQ",
@@ -72,7 +72,7 @@
       "price": 2356.0,
       "change_pct": 0.0,
       "precio_cierre_anterior": 2356.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "ABC.A",
@@ -80,7 +80,7 @@
       "price": 2856.0,
       "change_pct": 1.2,
       "precio_cierre_anterior": 2822.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "FNC",
@@ -88,7 +88,7 @@
       "price": 2750.0,
       "change_pct": 0.0,
       "precio_cierre_anterior": 2750.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "ENV",
@@ -96,7 +96,7 @@
       "price": 1190.0,
       "change_pct": 0.0,
       "precio_cierre_anterior": 1190.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "EFE",
@@ -104,7 +104,7 @@
       "price": 240.0,
       "change_pct": 0.0,
       "precio_cierre_anterior": 240.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "PGR",
@@ -112,7 +112,7 @@
       "price": 220.0,
       "change_pct": -12.0,
       "precio_cierre_anterior": 250.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "TDV.D",
@@ -120,7 +120,7 @@
       "price": 1360.0,
       "change_pct": 0.0,
       "precio_cierre_anterior": 1360.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "GZL",
@@ -128,7 +128,7 @@
       "price": 1600.0,
       "change_pct": 0.0,
       "precio_cierre_anterior": 1600.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "DOM",
@@ -136,7 +136,7 @@
       "price": 1140.0,
       "change_pct": 0.0,
       "precio_cierre_anterior": 1140.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "MPA",
@@ -144,7 +144,7 @@
       "price": 215.0,
       "change_pct": -2.27,
       "precio_cierre_anterior": 220.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "CCR",
@@ -152,7 +152,7 @@
       "price": 8957.66,
       "change_pct": 0.0,
       "precio_cierre_anterior": 8957.66,
-      "live": true
+      "live": false
     },
     {
       "ticker": "PTN",
@@ -160,7 +160,7 @@
       "price": 1519.0,
       "change_pct": -0.07,
       "precio_cierre_anterior": 1520.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "PCP.B",
@@ -168,7 +168,7 @@
       "price": 190.0,
       "change_pct": -1.3,
       "precio_cierre_anterior": 192.5,
-      "live": true
+      "live": false
     },
     {
       "ticker": "SVS",
@@ -176,7 +176,7 @@
       "price": 1790.0,
       "change_pct": 2.87,
       "precio_cierre_anterior": 1740.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "TPG",
@@ -184,7 +184,7 @@
       "price": 10.3,
       "change_pct": 0.0,
       "precio_cierre_anterior": 10.3,
-      "live": true
+      "live": false
     },
     {
       "ticker": "BVCC",
@@ -192,7 +192,7 @@
       "price": 925.0,
       "change_pct": -0.32,
       "precio_cierre_anterior": 928.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "ICP.B",
@@ -200,7 +200,7 @@
       "price": 115.3,
       "change_pct": 0.0,
       "precio_cierre_anterior": 115.3,
-      "live": true
+      "live": false
     },
     {
       "ticker": "CRM.A",
@@ -208,7 +208,7 @@
       "price": 760.0,
       "change_pct": -5.0,
       "precio_cierre_anterior": 800.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "PIV.B",
@@ -216,7 +216,7 @@
       "price": 51899.0,
       "change_pct": 0.0,
       "precio_cierre_anterior": 51899.0,
-      "live": true
+      "live": false
     },
     {
       "ticker": "IMP.B",

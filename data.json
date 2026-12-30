@@ -1,69 +1,69 @@
 {
-  "updated_at": "2026-12-29T20:33:04.495123+00:00",
+  "updated_at": "2026-12-30T01:37:09.881313+00:00",
   "bcv_rate": 950.05,
   "stocks": [
     {
       "ticker": "MVZ.A",
       "name": "Mercantil Servicios Financieros, C.A. (Clase A)",
       "price": 13110.0,
-      "change_pct": -1.24,
-      "precio_cierre_anterior": 13274.0,
+      "change_pct": 0.0,
+      "precio_cierre_anterior": 13110.0,
       "live": true
     },
     {
       "ticker": "MVZ.B",
       "name": "Mercantil Servicios Financieros, C.A. (Clase B)",
       "price": 11450.0,
-      "change_pct": 13.37,
-      "precio_cierre_anterior": 10100.0,
+      "change_pct": 0.0,
+      "precio_cierre_anterior": 11450.0,
       "live": true
     },
     {
       "ticker": "BVL",
       "name": "Banco de Venezuela, S.A. Banco Universal",
       "price": 2400.0,
-      "change_pct": 3.27,
-      "precio_cierre_anterior": 2324.0,
+      "change_pct": 0.0,
+      "precio_cierre_anterior": 2400.0,
       "live": true
     },
     {
       "ticker": "BPV",
       "name": "Banco Provincial, S.A. Banco Universal",
       "price": 1698.0,
-      "change_pct": 3.85,
-      "precio_cierre_anterior": 1635.0,
+      "change_pct": 0.0,
+      "precio_cierre_anterior": 1698.0,
       "live": true
     },
     {
       "ticker": "BNC",
       "name": "Banco Nacional de Crédito, C.A., Banco Universal",
       "price": 260.0,
-      "change_pct": 1.96,
-      "precio_cierre_anterior": 255.0,
+      "change_pct": 0.0,
+      "precio_cierre_anterior": 260.0,
       "live": true
     },
     {
       "ticker": "RST",
       "name": "C.A. Ron Santa Teresa",
       "price": 948.99,
-      "change_pct": -0.11,
-      "precio_cierre_anterior": 950.0,
+      "change_pct": 0.0,
+      "precio_cierre_anterior": 948.99,
       "live": true
     },
     {
       "ticker": "RST.B",
       "name": "C.A. Ron Santa Teresa (Clase B)",
       "price": 690.0,
-      "change_pct": 11.29,
-      "precio_cierre_anterior": 620.0,
+      "change_pct": 0.0,
+      "precio_cierre_anterior": 690.0,
       "live": true
     },
     {
       "ticker": "FNV",
       "name": "C.A. Fábrica Nacional de Vidrio",
       "price": 80.0,
-      "change_pct": 6.67,
-      "precio_cierre_anterior": 75.0,
+      "change_pct": 0.0,
+      "precio_cierre_anterior": 80.0,
       "live": true
     },
     {
@@ -78,8 +78,8 @@
       "ticker": "ABC.A",
       "name": "Banco del Caribe, C.A., Banco Universal",
       "price": 3029.99,
-      "change_pct": 4.48,
-      "precio_cierre_anterior": 2900.0,
+      "change_pct": 0.0,
+      "precio_cierre_anterior": 3029.99,
       "live": true
     },
     {
@@ -102,8 +102,8 @@
       "ticker": "EFE",
       "name": "Productos EFE, S.A.",
       "price": 243.84,
-      "change_pct": 2.45,
-      "precio_cierre_anterior": 238.0,
+      "change_pct": 0.0,
+      "precio_cierre_anterior": 243.84,
       "live": true
     },
     {
@@ -118,8 +118,8 @@
       "ticker": "TDV.D",
       "name": "C.A. Nacional Teléfonos de Venezuela (CANTV, Clase D)",
       "price": 1908.0,
-      "change_pct": 7.55,
-      "precio_cierre_anterior": 1774.0,
+      "change_pct": 0.0,
+      "precio_cierre_anterior": 1908.0,
       "live": true
     },
     {
@@ -142,8 +142,8 @@
       "ticker": "MPA",
       "name": "Manufacturas de Papel, C.A.",
       "price": 280.0,
-      "change_pct": 11.04,
-      "precio_cierre_anterior": 252.17,
+      "change_pct": 0.0,
+      "precio_cierre_anterior": 280.0,
       "live": true
     },
     {
@@ -166,16 +166,16 @@
       "ticker": "PCP.B",
       "name": "Fondo Petrolia, C.A. (Clase B)",
       "price": 220.0,
-      "change_pct": 2.33,
-      "precio_cierre_anterior": 214.99,
+      "change_pct": 0.0,
+      "precio_cierre_anterior": 220.0,
       "live": true
     },
     {
       "ticker": "SVS",
       "name": "Siderúrgica Venezolana \"Sivensa\", S.A.",
       "price": 2100.0,
-      "change_pct": 2.44,
-      "precio_cierre_anterior": 2050.0,
+      "change_pct": 0.0,
+      "precio_cierre_anterior": 2100.0,
       "live": true
     },
     {
@@ -190,8 +190,8 @@
       "ticker": "BVCC",
       "name": "Bolsa de Valores de Caracas, C.A.",
       "price": 960.0,
-      "change_pct": 3.23,
-      "precio_cierre_anterior": 930.0,
+      "change_pct": 0.0,
+      "precio_cierre_anterior": 960.0,
       "live": true
     },
     {
